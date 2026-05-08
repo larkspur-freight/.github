@@ -7,7 +7,7 @@ body:
     id: account
     attributes:
       label: Account code
-      description: The account code from the rating table, for example C-1042.
+      description: The account code from the rating table, for example C-1042. Do not write the company name in a public repository.
     validations:
       required: true
   - type: textarea
