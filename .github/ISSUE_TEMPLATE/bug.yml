@@ -1,0 +1,31 @@
+name: Bug
+description: Something in our software does not do what it should
+type: Bug
+labels: ["needs-info"]
+body:
+  - type: dropdown
+    id: terminal
+    attributes:
+      label: Terminal
+      options: [Stockton, Fresno, Reno, Sacramento, Sparks, Modesto, Carson City, Not terminal specific]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, what you got. Load numbers help, for example LKS-10142.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to see it again
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      description: S1 means loads cannot move.
+      options: ["S1 loads cannot move", "S2 wrong results", "S3 slower or awkward", "S4 cosmetic"]
+    validations:
+      required: true

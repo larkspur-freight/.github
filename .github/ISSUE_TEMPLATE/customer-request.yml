@@ -1,0 +1,28 @@
+name: Customer request
+description: A customer asked for something the software does not do yet
+type: Customer request
+labels: ["needs-info"]
+body:
+  - type: input
+    id: account
+    attributes:
+      label: Account code
+      description: The account code from the rating table, for example C-1042.
+    validations:
+      required: true
+  - type: textarea
+    id: ask
+    attributes:
+      label: What they asked for
+      description: In their words if you have them.
+    validations:
+      required: true
+  - type: input
+    id: needed-by
+    attributes:
+      label: Needed by
+      description: A date, for example 2026-05-22
+  - type: textarea
+    id: today
+    attributes:
+      label: What the terminal does today instead
