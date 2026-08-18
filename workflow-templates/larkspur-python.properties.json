@@ -1,0 +1,6 @@
+{
+  "name": "Larkspur Python service",
+  "description": "Calls the shared ci-python workflow and reports the ci check the ruleset requires.",
+  "iconName": "octicon-beaker",
+  "categories": ["Python"]
+}

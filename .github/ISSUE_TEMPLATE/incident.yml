@@ -1,0 +1,33 @@
+name: Incident
+description: Loads are late, wrong or stuck because of the software
+type: Incident
+labels: ["needs-info"]
+body:
+  - type: dropdown
+    id: terminal
+    attributes:
+      label: Terminal
+      options: [Stockton, Fresno, Reno, Sacramento, Sparks, Modesto, Carson City, More than one]
+    validations:
+      required: true
+  - type: input
+    id: started
+    attributes:
+      label: Started at
+      description: Local time, 24-hour, for example 2026-08-17 05:40
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact
+      description: How many loads, which doors, what the dispatcher did to work around it.
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options: ["S1 loads cannot move", "S2 wrong results", "S3 slower or awkward"]
+    validations:
+      required: true

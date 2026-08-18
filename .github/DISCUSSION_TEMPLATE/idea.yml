@@ -1,0 +1,13 @@
+title: "[Idea] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem at the terminal
+      description: Describe what happens on the dock or at dispatch, not the feature.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help
