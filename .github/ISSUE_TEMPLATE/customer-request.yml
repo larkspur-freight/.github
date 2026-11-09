@@ -10,6 +10,13 @@ body:
       description: The account code from the rating table, for example C-1042. Do not write the company name in a public repository.
     validations:
       required: true
+  - type: input
+    id: load
+    attributes:
+      label: Load number
+      description: The LKS number of a load that shows the problem, for example LKS-10455. Write "none" if there is no example.
+    validations:
+      required: true
   - type: textarea
     id: ask
     attributes:
@@ -21,7 +28,7 @@ body:
     id: needed-by
     attributes:
       label: Needed by
-      description: A date, for example 2026-05-22
+      description: A date, for example 2026-11-23
   - type: textarea
     id: today
     attributes:
