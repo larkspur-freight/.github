@@ -1,0 +1,27 @@
+name: Rate change request
+description: Ask for a change to a lane rate or a surcharge
+labels: ["rates"]
+body:
+  - type: dropdown
+    id: lane
+    attributes:
+      label: Lane
+      options:
+        - Reno to Fresno
+        - Fresno to Reno
+        - Stockton to Sparks
+        - Sacramento to Reno
+        - Another lane
+    validations:
+      required: true
+  - type: input
+    id: customer
+    attributes:
+      label: Customer asking
+      description: Name the customer, for example a produce shipper.
+  - type: textarea
+    id: why
+    attributes:
+      label: Why the rate should change
+    validations:
+      required: true
